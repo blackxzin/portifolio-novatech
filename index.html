@@ -96,6 +96,7 @@
             <a href="#process" class="nav-link">Processo</a>
             <a href="#duo-team" class="nav-link">A Dupla</a>
             <a href="#projects" class="nav-link">Projetos</a>
+            <a href="#feedback" class="nav-link">Feedback</a>
             <a href="#contact" class="nav-link">Contato</a>
           </nav>
 
@@ -115,6 +116,7 @@
           <a href="#process">Processo</a>
           <a href="#duo-team">A Dupla</a>
           <a href="#projects">Projetos</a>
+          <a href="#feedback">Feedback</a>
           <a href="#contact">Contato</a>
         </nav>
       </header>
@@ -544,6 +546,86 @@
           </div>
         </section>
 
+        <!-- Feedback: real client case + visitor feedback -->
+        <section class="section feedback-section" id="feedback" aria-labelledby="feedback-title">
+          <div class="container">
+            <div class="section-header">
+              <span class="section-tag">Feedback</span>
+              <h2 class="section-title" id="feedback-title">Feito de verdade. <span class="gradient-text">Diga o que achou.</span></h2>
+            </div>
+
+            <div class="feedback-layout">
+              <article class="case-card" aria-labelledby="case-strike-title">
+                <a class="case-shot" href="https://strike-thai-itai.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Abrir o site da Strike Thai Itaí">
+                  <img src="/examples/strike.webp" alt="Site da Strike Thai Itaí no celular" width="520" height="7000" loading="lazy" decoding="async" />
+                  <span class="case-shot-hint" aria-hidden="true">Passe o mouse para rolar</span>
+                </a>
+                <div class="case-body">
+                  <span class="case-kicker">Case real · Site feito pela NovaTech</span>
+                  <h3 class="case-title" id="case-strike-title">Strike Thai Itaí</h3>
+                  <p class="case-meta">Nós criamos, do zero, o site da Strike Thai Itaí: academia de artes marciais em Itaí (SP), do professor Rodrigo Biazon, com jiu-jitsu, muay thai, boxe e MMA do kids ao adulto. Fizemos o design, o código, a publicação e o SEO.</p>
+                  <span class="case-label">O que entregamos</span>
+                  <ul class="case-list">
+                    <li>Cards das quatro modalidades que viram e mostram as turmas e os horários</li>
+                    <li>Aula experimental grátis pelo WhatsApp, com a mensagem já pronta</li>
+                    <li>Trajetória e títulos do professor, galeria de fotos e mapa de como chegar</li>
+                    <li>SEO local: endereço, horários e dados de academia que o Google entende</li>
+                  </ul>
+                  <div class="case-tags" aria-label="Tecnologias">
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span><span>SEO local</span><span>WhatsApp</span>
+                  </div>
+                  <figure class="case-quote">
+                    <figcaption class="case-label">O que o cliente disse no WhatsApp</figcaption>
+                    <div class="wa-bubbles">
+                      <p class="wa-bubble">Tá jóia.. mas ficou muito top ...😁👏👏👏🙏 <time>10:41</time></p>
+                      <p class="wa-bubble">Opa... Muito obrigado, Deus abençoe 🙏🙏 <time>11:21</time></p>
+                      <p class="wa-bubble">Top demais... 🙏🙏👏👏 <time>11:34</time></p>
+                    </div>
+                    <cite>Strike Thai Itaí, pelo WhatsApp</cite>
+                  </figure>
+                  <a class="btn btn-primary case-link" href="https://strike-thai-itai.vercel.app" target="_blank" rel="noopener noreferrer">Ver o site ao vivo ↗</a>
+                </div>
+              </article>
+
+              <form class="feedback-form" id="feedback-form" novalidate>
+                <h3 class="feedback-form-title">Deixe seu feedback</h3>
+                <p class="feedback-form-lead">Já fez um projeto com a gente ou só passou por aqui? Conte o que achou. A mensagem chega direto no nosso WhatsApp.</p>
+
+                <fieldset class="feedback-who">
+                  <legend>Você é</legend>
+                  <label><input type="radio" name="who" value="Cliente NovaTech" checked /> <span>Cliente</span></label>
+                  <label><input type="radio" name="who" value="Visitante do site" /> <span>Visitante</span></label>
+                </fieldset>
+
+                <fieldset class="feedback-rating">
+                  <legend>Sua nota</legend>
+                  <div class="rating-stars">
+                    <input type="radio" name="rating" id="rate-5" value="5" /><label for="rate-5" title="5 estrelas"><span class="sr-only">5 estrelas</span></label>
+                    <input type="radio" name="rating" id="rate-4" value="4" /><label for="rate-4" title="4 estrelas"><span class="sr-only">4 estrelas</span></label>
+                    <input type="radio" name="rating" id="rate-3" value="3" /><label for="rate-3" title="3 estrelas"><span class="sr-only">3 estrelas</span></label>
+                    <input type="radio" name="rating" id="rate-2" value="2" /><label for="rate-2" title="2 estrelas"><span class="sr-only">2 estrelas</span></label>
+                    <input type="radio" name="rating" id="rate-1" value="1" /><label for="rate-1" title="1 estrela"><span class="sr-only">1 estrela</span></label>
+                  </div>
+                </fieldset>
+
+                <label class="feedback-field">
+                  <span>Seu nome <em>(opcional)</em></span>
+                  <input type="text" name="name" maxlength="60" autocomplete="name" placeholder="Como podemos te chamar" />
+                </label>
+
+                <label class="feedback-field">
+                  <span>Seu feedback</span>
+                  <textarea name="message" rows="4" maxlength="600" required placeholder="O que gostou, o que podemos melhorar..."></textarea>
+                  <small class="feedback-count" aria-live="polite"><b id="feedback-count">0</b>/600</small>
+                </label>
+
+                <p class="feedback-status" id="feedback-status" role="status" aria-live="polite"></p>
+                <button type="submit" class="btn btn-primary feedback-submit">Enviar feedback pelo WhatsApp</button>
+              </form>
+            </div>
+          </div>
+        </section>
+
         <!-- Contact & Hire Section -->
         <section class="section contact-section" id="contact">
           <div class="container">
@@ -664,6 +746,7 @@
               <li><a href="#process">Como funciona</a></li>
               <li><a href="#duo-team">A Dupla</a></li>
               <li><a href="#projects">Projetos</a></li>
+              <li><a href="#feedback">Feedback</a></li>
               <li><a href="#contact">Contato</a></li>
             </ul>
           </div>

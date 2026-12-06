@@ -3,7 +3,7 @@ export const VIEWS = [
   { id: 'welcome', label: 'Início', sections: ['intro'] },
   { id: 'examples', label: 'Exemplos', sections: ['hero', 'bot'] },
   { id: 'skills', label: 'O que fazemos', sections: ['services', 'stack', 'process'] },
-  { id: 'quests', label: 'Missões', sections: ['stats', 'projects'] },
+  { id: 'quests', label: 'Missões', sections: ['stats', 'projects', 'feedback'] },
   { id: 'budget', label: 'Orçamento', sections: ['pricing'] },
   { id: 'team', label: 'A dupla', sections: ['duo-team', 'benefits'] },
   { id: 'contact', label: 'Contato', sections: ['contact'] }
@@ -21,6 +21,7 @@ export const QUESTS = {
   process: ['Planejar a missão', 'Entender as etapas, do primeiro contato ao site no ar.', ['Sem surpresas']],
   stats: ['Ler o painel', 'Ver os números da dupla, contados do próprio portfólio.', ['Transparência']],
   projects: ['Ver missões concluídas', 'Abrir os projetos e testar os demos ao vivo.', ['Prova real']],
+  feedback: ['Deixar sua marca', 'Ver um site entregue de verdade e contar o que achou do nosso trabalho.', ['Melhoria contínua']],
   pricing: ['Pedir orçamento', 'Contar o que precisa e quanto pretende investir.', ['Proposta justa']],
   'duo-team': ['Conhecer os jogadores', 'Saber quem vai construir o seu projeto.', ['Contato direto']],
   benefits: ['Rotina de trabalho', 'Ver como a dupla trabalha no dia a dia.', ['Confiança']],

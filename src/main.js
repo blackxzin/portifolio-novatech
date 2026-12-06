@@ -8,6 +8,7 @@ import './styles/gameui.css';
 import './styles/scene.css';
 import './styles/strip.css';
 import './styles/novatech.css';
+import './styles/feedback.css';
 import { projectsData, freelanceBenefits, processSteps } from './data/portfolioData.js';
 import { applyTiltEffect } from './components/tiltEffect.js';
 import { setupProjectModal } from './components/projectModal.js';
@@ -22,6 +23,7 @@ import { setupTechScene } from './components/techScene.js';
 import { setupStatsPanel } from './components/statsPanel.js';
 import { setupLogo3d } from './components/logo3d.js';
 import { setupStackOrbit } from './components/stackOrbit.js';
+import { setupFeedbackForm } from './components/feedbackForm.js';
 import { PILLARS } from './data/novatech.js';
 import {
   setupReveal, renderStackMarquee, setupHeroPhone, setupScrollEffects, setupMobileMenu
@@ -70,6 +72,7 @@ class PortfolioApp {
     setupStatsPanel();
     setupLogo3d();
     setupStackOrbit();
+    setupFeedbackForm();
     setupAppShell();
     setupHud();
     setupTechScene();
