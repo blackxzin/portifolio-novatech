@@ -1,4 +1,4 @@
-// NovaTech: the four pillars from the logo and the tools behind each one.
+// NovaTech: the pillars of what we do and the tools behind each one.
 // Every tool listed here was used in a real project of the portfolio or by one of the two devs.
 
 export const PILLARS = [
@@ -61,6 +61,36 @@ export const PILLARS = [
       'Revisão de segurança com base no OWASP'
     ],
     tools: ['Vercel', 'Docker', 'Firebase', 'PostgreSQL', 'Linux', 'OWASP']
+  },
+  {
+    id: 'ads',
+    icon: 'megaphone',
+    title: 'Campanhas no Google Ads',
+    what: 'Anúncios no Google para quem já está procurando o que você vende: seu negócio aparece no topo da busca, com a verba que você define e cada contato medido.',
+    forWho: 'Negócios que querem mais clientes agora, sem esperar o site subir sozinho no Google.',
+    delivers: [
+      'Criação e configuração da conta e das campanhas',
+      'Pesquisa de palavras-chave da sua cidade e do seu nicho',
+      'Anúncios que levam direto para o site ou o WhatsApp',
+      'Medição de conversões: cliques no WhatsApp, ligações e formulários',
+      'Acompanhamento e ajustes para gastar melhor a verba'
+    ],
+    tools: ['Google Ads', 'Rede de Pesquisa', 'Palavras-chave', 'Conversões', 'Landing pages']
+  },
+  {
+    id: 'crm',
+    icon: 'users',
+    title: 'CRM Completo',
+    what: 'Um sistema para organizar seus clientes e suas vendas num lugar só: cada contato, conversa, orçamento e próximo passo registrado, sem planilha perdida nem cliente esquecido.',
+    forWho: 'Negócios que atendem muita gente pelo WhatsApp e querem saber em que pé está cada venda.',
+    delivers: [
+      'Cadastro de clientes com histórico de contatos e compras',
+      'Funil de vendas em etapas, do primeiro contato ao fechamento',
+      'Integração com WhatsApp, site e formulários',
+      'Lembretes de retorno e tarefas da equipe',
+      'Painel com vendas, metas e relatórios'
+    ],
+    tools: ['Funil de vendas', 'WhatsApp API', 'PostgreSQL', 'React', 'Relatórios']
   }
 ];
 
@@ -71,5 +101,7 @@ export const STACK_GROUPS = [
   { id: 'mobile', label: 'Apps e desktop', why: 'Aplicativos para iPhone e Android e programas para o computador.', tools: ['Swift', 'SwiftUI', 'Android', 'Unity 3D'] },
   { id: 'auto', label: 'Automação e IA', why: 'Robôs e fluxos que trabalham sozinhos, 24 horas por dia.', tools: ['n8n', 'Webhooks', 'WhatsApp API', 'Modelos de IA', 'Machine Learning', 'Pandas'] },
   { id: 'cloud', label: 'Dados e cloud', why: 'Onde tudo fica guardado, com backup, e no ar o tempo todo.', tools: ['PostgreSQL', 'SQL Server', 'Firebase', 'Docker', 'Vercel', 'Linux'] },
+  { id: 'ads', label: 'Anúncios no Google', why: 'Campanhas que colocam você na frente de quem já está procurando o seu serviço.', tools: ['Google Ads', 'Rede de Pesquisa', 'Palavras-chave', 'Conversões'] },
+  { id: 'crm', label: 'CRM e vendas', why: 'Clientes, conversas e vendas organizados num só lugar, com lembretes e relatórios.', tools: ['Funil de vendas', 'Cadastro de clientes', 'Follow-up', 'Dashboards'] },
   { id: 'sec', label: 'Segurança', why: 'Proteção de dados, senhas e acessos desde o primeiro dia.', tools: ['OWASP', 'JWT', 'OAuth', 'HTTPS'] }
 ];

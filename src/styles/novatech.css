@@ -200,3 +200,24 @@
 @media (update: slow), (update: none) {
   .logo3d::before, .logo3d-ring, .logo3d-cube, .logo3d-floor::before, .stack-sphere::after { animation: none; }
 }
+
+/* ---------- Six pillars (Google Ads + CRM) ---------- */
+/* 6 cards: two rows of three. */
+@media (min-width: 1101px) {
+  .services-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 641px) and (max-width: 1100px) {
+  .services-grid > .pillar-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+.app-mode .services-grid > .pillar-card { grid-column: auto; }
+/* Odd number of tool groups: the last one takes the full row. */
+.stack-group:last-child:nth-child(odd) { grid-column: 1 / -1; }
+@media (max-width: 560px) { .stack-group:last-child:nth-child(odd) { grid-column: auto; } }
+/* Six quick links under the hero. */
+/* Columns sized by their word ("Sistemas" is the widest), spread across the row. */
+.hero-stats-row { grid-template-columns: repeat(6, auto); justify-content: space-between; gap: 0.7rem; }
+.hero-stats-row .stat-number { font-size: clamp(1.25rem, 1.6vw, 1.55rem); }
+@media (max-width: 860px) {
+  .hero-stats-row { grid-template-columns: repeat(2, minmax(0, 1fr)); justify-content: stretch; }
+  .hero-stats-row > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
