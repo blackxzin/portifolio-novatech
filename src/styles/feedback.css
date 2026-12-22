@@ -1,4 +1,4 @@
-/* Feedback section: real client case (Strike Thai Itaí) + feedback form that opens WhatsApp. */
+/* Feedback section: real client cases (Strike Thai Itaí, Dra. Adriana Lopes) + feedback form that opens WhatsApp. */
 
 .sr-only {
   position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
@@ -135,12 +135,22 @@
   .case-shot { width: min(220px, 62vw); justify-self: center; transform: none; }
 }
 
-/* Desktop strip: side by side, sized to fit the panel height. */
+/* Desktop strip: header, then each real case and the form side by side, sized to fit the panel height. */
 .app-mode #feedback { width: auto; }
-.app-mode #feedback > .container { width: min(1180px, 88vw); }
-.app-mode .feedback-layout { grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.9fr); }
-.app-mode .case-card { grid-template-columns: minmax(150px, 200px) minmax(0, 1fr); }
+.app-mode #feedback > .container {
+  flex: 0 0 auto; width: max-content; display: flex; align-items: center; gap: clamp(2rem, 3.5vw, 3.5rem);
+  padding-right: clamp(3rem, 6vw, 6rem);
+}
+.app-mode #feedback .section-header { flex: 0 0 auto; width: 340px; margin: 0; }
+.app-mode .feedback-layout, .app-mode .case-stack { display: flex; align-items: stretch; gap: 1.4rem; }
+.app-mode .case-card { flex: 0 0 auto; width: 620px; grid-template-columns: minmax(150px, 200px) minmax(0, 1fr); }
+.app-mode .feedback-form { flex: 0 0 auto; width: 380px; }
 
 @media (update: slow), (update: none) {
   .case-shot, .case-shot img { transition: none; animation: none; }
 }
+
+/* Several real cases stacked in the left column. */
+.case-stack { display: grid; gap: clamp(1rem, 2.4vw, 1.6rem); align-content: start; min-width: 0; }
+/* Taller screenshot (10348/520 = 19.9 phone widths): scroll ~89.7% to reach the footer. */
+.case-shot--long:hover img, .case-shot--long:focus-visible img { transform: translateY(-89.7%); }

@@ -21,7 +21,7 @@ export const QUESTS = {
   process: ['Planejar a missão', 'Entender as etapas, do primeiro contato ao site no ar.', ['Sem surpresas']],
   stats: ['Ler o painel', 'Ver os números da dupla, contados do próprio portfólio.', ['Transparência']],
   projects: ['Ver missões concluídas', 'Abrir os projetos e testar os demos ao vivo.', ['Prova real']],
-  feedback: ['Deixar sua marca', 'Ver um site entregue de verdade e contar o que achou do nosso trabalho.', ['Melhoria contínua']],
+  feedback: ['Deixar sua marca', 'Ver sites entregues de verdade e contar o que achou do nosso trabalho.', ['Melhoria contínua']],
   pricing: ['Ver os preços', 'Comparar os pacotes: implantação uma vez e mensalidade.', ['Preço claro']],
   'duo-team': ['Conhecer os jogadores', 'Saber quem vai construir o seu projeto.', ['Contato direto']],
   benefits: ['Rotina de trabalho', 'Ver como a dupla trabalha no dia a dia.', ['Confiança']],
