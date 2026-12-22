@@ -14,7 +14,7 @@ import { applyTiltEffect } from './components/tiltEffect.js';
 import { setupProjectModal } from './components/projectModal.js';
 import { iconSvg } from './components/icon.js';
 import { bindWhatsappLinks, whatsappUrl } from './data/contact.js';
-import { setupOfferSection } from './components/offerSection.js';
+import { setupOfferSection, setupPackages } from './components/offerSection.js';
 import { setupBotDemo } from './components/botDemo.js';
 import { setupHeroExamples } from './components/heroExamples.js';
 import { setupHud } from './components/hud.js';
@@ -60,6 +60,7 @@ class PortfolioApp {
     this.refreshTiltCards();
 
     // 6. Offer, motion & contact links
+    setupPackages();
     setupOfferSection();
     setupBotDemo();
     renderStackMarquee();

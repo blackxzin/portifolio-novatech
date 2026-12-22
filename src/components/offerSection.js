@@ -1,4 +1,4 @@
-import { OFFER } from '../data/offer.js';
+import { OFFER, PACKAGES } from '../data/offer.js';
 import { whatsappUrl } from '../data/contact.js';
 import { iconSvg } from './icon.js';
 
@@ -107,4 +107,27 @@ export function setupOfferSection() {
     </div>
     ${renderGuarantees()}
   `;
+}
+
+function renderPackage(pkg) {
+  const msg = `Olá, Lucas e Felipe! Vi o portfólio e quero saber mais do pacote ${pkg.name}.`;
+  return `
+    <li class="pkg-card${pkg.featured ? ' is-featured' : ''}">
+      ${pkg.featured ? '<span class="pkg-ribbon">Tudo integrado</span>' : ''}
+      <h3 class="pkg-name">${pkg.name}</h3>
+      <p class="pkg-desc">${pkg.desc}</p>
+      <dl class="pkg-prices">
+        <div><dt>Implantação <small>(uma vez)</small></dt><dd>${pkg.setup}</dd></div>
+        <div><dt>Mensalidade</dt><dd>${pkg.monthly}<small>/mês</small></dd></div>
+      </dl>
+      ${pkg.note ? `<p class="pkg-note">${pkg.note}</p>` : ''}
+      <a class="pkg-cta" href="${whatsappUrl(msg)}" target="_blank" rel="noopener noreferrer">Quero este <span aria-hidden="true">→</span></a>
+    </li>
+  `;
+}
+
+export function setupPackages() {
+  const container = document.getElementById('packages-app');
+  if (!container) return;
+  container.innerHTML = `<ul class="pkg-grid">${PACKAGES.map(renderPackage).join('')}</ul>`;
 }

@@ -102,3 +102,8 @@
   .app-mode .offer-grid > .offer-details { width: auto; display: grid; grid-template-columns: repeat(3, 290px); gap: 1rem; align-items: start; }
   .app-mode .offer-grid > .offer-details > * { margin: 0; }
 }
+
+/* Pricing: package table runs as 3 columns x 2 rows next to the header */
+.app-mode .pkg-grid { flex: 0 0 auto; width: 900px; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0; }
+.app-mode .pkg-subhead { display: none; }
+.app-mode #pricing .client-proof--center { justify-content: flex-start; text-align: left; margin: 1.2rem 0 0; }
